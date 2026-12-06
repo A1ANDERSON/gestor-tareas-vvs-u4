@@ -1,0 +1,59 @@
+TAP version 13
+# Subtest: CP-01 crea una tarea pendiente con ID y titulo
+ok 1 - CP-01 crea una tarea pendiente con ID y titulo
+  ---
+  duration_ms: 82.6568
+  type: 'test'
+  ...
+# Subtest: CP-02 lista las dos tareas guardadas
+ok 2 - CP-02 lista las dos tareas guardadas
+  ---
+  duration_ms: 224.1846
+  type: 'test'
+  ...
+# Subtest: CP-03 cambia el estado de la tarea indicada
+ok 3 - CP-03 cambia el estado de la tarea indicada
+  ---
+  duration_ms: 141.3347
+  type: 'test'
+  ...
+# Subtest: CP-04 elimina solo la tarea con el ID indicado
+ok 4 - CP-04 elimina solo la tarea con el ID indicado
+  ---
+  duration_ms: 196.2237
+  type: 'test'
+  ...
+# Subtest: CP-05 rechaza crear con titulo vacio
+ok 5 - CP-05 rechaza crear con titulo vacio
+  ---
+  duration_ms: 121.2629
+  type: 'test'
+  ...
+# Subtest: CP-06 rechaza eliminar un ID inexistente
+ok 6 - CP-06 rechaza eliminar un ID inexistente
+  ---
+  duration_ms: 118.5441
+  type: 'test'
+  ...
+# Subtest: CP-07 rechaza un estado invalido
+ok 7 - CP-07 rechaza un estado invalido
+  ---
+  duration_ms: 118.7956
+  type: 'test'
+  ...
+# Subtest: CP-08 recupera las tareas al restaurar el JSON y reiniciar
+ok 8 - CP-08 recupera las tareas al restaurar el JSON y reiniciar
+  ---
+  duration_ms: 335.28
+  type: 'test'
+  ...
+# Tareas recuperadas: 2/2
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1434.4594
